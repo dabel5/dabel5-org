@@ -1072,6 +1072,71 @@ main, .site-footer {
 }
 
 /* ──────────────────────────────────────────────
+   Repos Page
+   ────────────────────────────────────────────── */
+
+.repos-page {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 6rem 1.5rem 3rem;
+}
+
+.repos-page h1 {
+  font-size: 2rem;
+  color: #fff;
+  margin-bottom: 0.5rem;
+}
+
+.repos-lead {
+  font-size: 0.95rem;
+  color: #6b7280;
+  margin-bottom: 2rem;
+}
+
+.repos-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.repo-card {
+  display: block;
+  padding: 1.5rem;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 8px;
+  text-decoration: none;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.repo-card:hover {
+  border-color: rgba(240, 180, 41, 0.4);
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.repo-name {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #F5A623;
+  margin-bottom: 0.5rem;
+}
+
+.repo-icon {
+  flex-shrink: 0;
+  color: #6b7280;
+}
+
+.repo-desc {
+  font-size: 0.85rem;
+  color: #9ca3af;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* ──────────────────────────────────────────────
    404 Error Page
    ────────────────────────────────────────────── */
 
@@ -1286,6 +1351,7 @@ main, .site-footer {
   }
 
   .lang-list { grid-template-columns: repeat(2, 1fr); }
+  .repos-grid { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 480px) {

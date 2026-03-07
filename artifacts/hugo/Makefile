@@ -2,7 +2,7 @@ HUGO := /home/parkjunwoo/bin/hugo
 INDEXNOW_KEY := bcd1558e4cad4de28b1897df7e6e9415
 DOMAIN := https://dabel5.org
 
-.PHONY: serve build clean deploy indexnow
+.PHONY: serve build clean deploy indexnow archive
 
 serve:
 	$(HUGO) server -D
@@ -29,3 +29,14 @@ indexnow:
 		-d "{\"host\":\"dabel5.org\",\"key\":\"$(INDEXNOW_KEY)\",\"keyLocation\":\"$(DOMAIN)/$(INDEXNOW_KEY).txt\",\"urlList\":$$URL_LIST}" \
 		-w "\nHTTP %{http_code}\n"; \
 	echo "Done."
+
+archive:
+	@echo "Submitting to Wayback Machine..."
+	@URLS=$$(grep -oP '(?<=<loc>)[^<]+' public/sitemap.xml 2>/dev/null); \
+	if [ -z "$$URLS" ]; then echo "No URLs found. Run 'make build' first."; exit 1; fi; \
+	for url in $$URLS; do \
+		CODE=$$(curl -s -o /dev/null -w "%{http_code}" "https://web.archive.org/save/$$url"); \
+		echo "  $$CODE $$url"; \
+		sleep 6; \
+	done; \
+	echo "Wayback Machine done."
