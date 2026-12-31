@@ -76,7 +76,7 @@ hugo --minify           # Production build → public/
 ## License
 
 - Content (`content/`, `static/images/`): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
-- Code (everything else): [MIT](LICENSE)
+- Code (everything else): [MITNC-1.1](LICENSE)
 
 ## Author
 

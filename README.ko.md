@@ -76,7 +76,7 @@ hugo --minify           # 프로덕션 빌드 → public/
 ## 라이선스
 
 - 콘텐츠 (`content/`, `static/images/`): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
-- 코드 (그 외 전부): [MIT](LICENSE)
+- 코드 (그 외 전부): [MITNC-1.1](LICENSE)
 
 ## 저자
 
