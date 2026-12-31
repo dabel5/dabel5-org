@@ -9,6 +9,7 @@ serve:
 
 build:
 	$(HUGO) --minify
+	python3 scripts/usage-policy.py .
 
 clean:
 	rm -rf public/
