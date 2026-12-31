@@ -77,8 +77,7 @@ hugo --minify           # 프로덕션 빌드 → public/
 
 ## 라이선스
 
-- 콘텐츠 (`content/`, `static/images/`): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
-- 코드 (그 외 전부): [MIT](LICENSE)
+별도 표시가 없는 자체 콘텐츠와 코드는 [MITNC-1.1](LICENSE)을 따릅니다. 제3자 자료의 이용 조건과 기존에 부여한 권한은 유지됩니다.
 
 ## 저자
 
